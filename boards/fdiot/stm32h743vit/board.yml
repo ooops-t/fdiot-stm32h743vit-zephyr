@@ -1,0 +1,6 @@
+board:
+  name: stm32h743vit
+  full_name: fdiot-stm32h743vit
+  vendor: fdiot
+  socs:
+    - name: stm32h743xx
