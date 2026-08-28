@@ -1,0 +1,10 @@
+description: MS8313 Brushless DC (BLDC) Motor Driver
+
+compatible: "ms8313"
+
+include: base.yaml
+
+properties:
+  pwms:
+    required: true
+    type: phandle-array

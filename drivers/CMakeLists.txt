@@ -1,0 +1,1 @@
+zephyr_library_sources(ms8313.c)

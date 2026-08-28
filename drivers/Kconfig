@@ -1,0 +1,3 @@
+config MS8313
+    bool "ms8313 driver"
+    default y

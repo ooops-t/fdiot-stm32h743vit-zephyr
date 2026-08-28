@@ -1,0 +1,20 @@
+#include <dt-bindings/pwm/pwm.h>
+/ {
+	ms8313: ms8313 {
+		compatible = "ms8313";
+		status = "okay";
+		pwms = <&pwm12 1 20000 PWM_POLARITY_NORMAL>;
+	};
+};
+
+
+&timers12 {
+	st,prescaler = <10000>;
+	status = "okay";
+
+	pwm12: pwm {
+		status = "okay";
+		pinctrl-0 = <&tim12_ch1_pb14>;
+		pinctrl-names = "default";
+	};
+};

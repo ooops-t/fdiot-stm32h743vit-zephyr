@@ -1,5 +1,6 @@
 /dts-v1/;
 #include <st/h7/stm32h743Xi.dtsi>
+#include <st/h7/stm32h743vitx-pinctrl.dtsi>
 
 / {
 	model = "fdiot stm32h743vit board v1";
